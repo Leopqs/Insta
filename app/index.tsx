@@ -1,5 +1,6 @@
 import { router } from 'expo-router';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import Entypo from '@expo/vector-icons/Entypo';
+import { SafeAreaView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
 export default function HomeScreen() {
 
@@ -13,31 +14,57 @@ export default function HomeScreen() {
 		})
 	}
 	return (
-		<View>
-			<Text>Tela de login aqui</Text>
+		<View style={styles.container}>
+			<View style={styles.parteCima}>
+				<View style={styles.logo}>
+					<Entypo name="camera" size={24} color="black" />
+				</View>
+			</View>
 
-			<TouchableOpacity onPress={entrar}>
-				<Text>Entrar</Text>
-			</TouchableOpacity>
+			<View style={styles.login}>
+				<View style={styles.titulo}>
+				<Text>Login</Text>
+				</View>
+
+				<View>
+					<text>Email</text>
+				</View>
+
+				<View>
+					<text>Senha</text>
+				</View>
+
+				<TouchableOpacity onPress={entrar}>
+					<Text>Entrar</Text>
+				</TouchableOpacity>
+			</View>
 		</View>
 	);
 }
 
 const styles = StyleSheet.create({
-	titleContainer: {
-		flexDirection: 'row',
+	container: {
+		flex: 1, 
+		backgroundColor: 'black',
+	},
+
+	parteCima: {
+		flex: 1,
 		alignItems: 'center',
-		gap: 8,
 	},
-	stepContainer: {
-		gap: 8,
-		marginBottom: 8,
+
+	logo: {
+		backgroundColor: "white",
+		padding: 10
 	},
-	reactLogo: {
-		height: 178,
-		width: 290,
-		bottom: 0,
-		left: 0,
-		position: 'absolute',
+
+	login: {
+		backgroundColor: 'white',
+		alignItems: 'center',
+		justifyContent: 'space-evenly',
 	},
+
+	titulo: {
+		
+	}
 });

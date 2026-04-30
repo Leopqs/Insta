@@ -5,7 +5,7 @@ import { router } from 'expo-router';
 export default function HomeScreen() {
 	return (
 		<View>
-			<Text>Tela home</Text>
+			<Text>Tela detalhes</Text>
 
 			<TouchableOpacity onPress={() => router.back()}>
 				<Text>Voltar para index principal</Text>
